@@ -7,3 +7,12 @@
 
 <img width="1001" height="707" alt="image" src="https://github.com/user-attachments/assets/c6ffe421-b371-46bf-bd3c-d24942d0c326" />
 
+Готував тези доповіді на конференцію з цифрової трансформації які одобрили та додали до Збірника
+
+<img width="497" height="701" alt="image" src="https://github.com/user-attachments/assets/6afe75bf-ec1a-40be-87d6-b8bc097b9e30" />
+<img width="498" height="698" alt="image" src="https://github.com/user-attachments/assets/6a539290-c951-4b48-9c76-609a7d0a1ea4" />
+
+<img width="739" height="910" alt="image" src="https://github.com/user-attachments/assets/1d10443c-3c4a-4a94-8a89-be1dcdd5d5f4" />
+<img width="741" height="282" alt="image" src="https://github.com/user-attachments/assets/0cd5a326-be11-4dcb-867a-9a513b3e94a3" />
+
+
